@@ -16,6 +16,27 @@
 // keys      조작법 [키 목록, 동작]
 window.GAMES = [
   {
+    id: 'world-tour',
+    title: '지구한바퀴',
+    tagline: '세계 도시를 돌며 땅을 사고 건물을 올리는 AI 대전 보드게임',
+    about: '주사위를 굴려 세계 40칸을 돌며 도시와 명소를 사들이고 별장·빌딩·호텔을 올립니다. 남의 땅에서는 통행료를 내야 하니, AI 상대들이 모두 파산할 때까지 살아남으면 승리합니다.',
+    genre: '보드게임',
+    dim: '2D',
+    added: '2026-12-06',
+    url: 'https://jhleebre.github.io/world-tour/',
+    repo: 'https://github.com/jhleebre/world-tour',
+    cover: 'assets/covers/world-tour.jpg',
+    accent: '#e8b86a',
+    touch: true,
+    features: ['개인전(AI 1~5명) · 팀전(나와 AI 팀원 vs AI 2명)', '긴 게임 · 짧은 게임 두 가지 건설 방식', '행운카드, 무인도, 세계여행, 여행기금', '진행 상황 자동 저장 · 이어하기'],
+    keys: [
+      [['클릭'], '주사위 굴리기 · 구입 · 건설 · 패스'],
+      [['칸 클릭'], '도시 가격표 보기 · 세계여행 목적지 고르기'],
+      [['기록'], '지난 진행 기록 보기'],
+      [['⋯'], '게임 종료 · 기권 · 새 게임'],
+    ],
+  },
+  {
     id: 'tetris',
     title: '별조각 쌓기',
     tagline: '떨어지는 별조각을 맞춰 가로줄을 지우는 낙하 블록 퍼즐',

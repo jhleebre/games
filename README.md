@@ -6,6 +6,7 @@
 
 | 게임 | 장르 | 저장소 |
 | --- | --- | --- |
+| [지구한바퀴](https://jhleebre.github.io/world-tour/) | 보드게임 · 2D | [world-tour](https://github.com/jhleebre/world-tour) |
 | [별조각 쌓기](https://jhleebre.github.io/tetris/) | 퍼즐 · 2D | [tetris](https://github.com/jhleebre/tetris) |
 | [스타쉽 질주](https://jhleebre.github.io/starship/) | 레이싱 · 3D | [starship](https://github.com/jhleebre/starship) |
 | [하늘끝 탑 3D](https://jhleebre.github.io/sky-tower/) | 플랫포머 · 3D | [sky-tower](https://github.com/jhleebre/sky-tower) |
